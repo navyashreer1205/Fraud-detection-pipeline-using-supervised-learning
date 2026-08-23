@@ -1,0 +1,24 @@
+FRAUD DETECTION PIPELINE - CLASSIFICATION REPORT
+
+LOGISTIC REGRESSION
+
+Accuracy : 20%
+
+Precision : 0.14
+
+Recall : 0.20
+
+F1 Score : 0.16
+
+RANDOM FOREST
+
+Accuracy : 10%
+
+Precision : 0.07
+
+Recall : 0.10
+
+F1 Score : 0.08
+
+Conclusion:
+Logistic Regression achieved better overall performance than Random Forest on this dataset.
